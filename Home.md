@@ -1,0 +1,7 @@
+# Welcome to the DienstplanDLRG wiki!
+
+
+## Upgrade Guide
+If you upgrade from a older version do a step by step upgrade over all major versions. Follow the manuals:
+
+[[Upgrade 2018.1 -> 2019.1|upgrade2018.1to2019.1]]
