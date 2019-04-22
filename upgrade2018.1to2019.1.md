@@ -25,3 +25,4 @@
 6. Update Database Layout: `php artisan migrate`
 7. Migrate Database Data: `php artisan db:seed --class=Update2018_1to2019_1`
 8. Start webserver
+9. Login with your Admin account and change Client Settings e.g. [https://dlrgdienstplan.de/client](https://dlrgdienstplan.de/client)
