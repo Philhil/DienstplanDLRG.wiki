@@ -24,5 +24,6 @@
 5. Update dependencies: `php composer.phar install && php composer.phar dump-autoload -o`
 6. Update Database Layout: `php artisan migrate`
 7. Migrate Database Data: `php artisan db:seed --class=Update2018_1to2019_1`
-8. Start webserver
-9. Login with your Admin account and change Client Settings e.g. [https://dlrgdienstplan.de/client](https://dlrgdienstplan.de/client)
+8. Restart queue worker `php artisan queue:restart`
+9. Start webserver
+10. Login with your Admin account and change Client Settings e.g. [https://dlrgdienstplan.de/client](https://dlrgdienstplan.de/client)
