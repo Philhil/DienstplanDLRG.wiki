@@ -3,7 +3,7 @@
 1. Stop Webserver to prevent changes of users
 2. Make a Backup of your Database!
 3. Get new Codebase:
-`git checkout tags/2018.1`
+`git checkout tags/2019.1`
 4. Update.env File: you can compare .env.example with your .env or just add the following updates to your .env file:
 > impressum.name="Maria Mustermann"
 
