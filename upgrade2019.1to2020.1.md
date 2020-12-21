@@ -1,9 +1,10 @@
 # This is in construction and not finalized! 
 
-changes 2020.1:
-- training
-- login
-- remove some bugs
+# Changelog 2020.1:
+- Add training module
+- Redesign landing pages
+- remove small bugs
+- userguide accable in menu
 
 # Upgrade Guide 2019.1 to 2020.1
 If you come from a version before 2019.1 please upgrade sequentially
