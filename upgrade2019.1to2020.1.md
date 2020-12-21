@@ -1,0 +1,21 @@
+# This is in construction and not finalized! 
+
+changes 2020.1:
+- training
+- login
+- remove some bugs
+
+# Upgrade Guide 2019.1 to 2020.1
+If you come from a version before 2019.1 please upgrade sequentially
+
+1. Stop Webserver oder set laravel to maintance `php artisan down` to prevent changes of users
+2. Make a Backup of your Database!
+3. Get new Codebase:
+`git checkout tags/2020.1`
+4. Update.env File: you can compare .env.example with your .env or just add the following updates to your .env file:
+> OFFER.DIENSTPLAN=true
+
+5. Update dependencies: `php composer.phar install && php composer.phar dump-autoload -o`
+6. Update Database Layout: `php artisan migrate`
+7. Restart queue worker `php artisan queue:restart`
+8. Start webserver or reactivate laravel `php artisan up`
