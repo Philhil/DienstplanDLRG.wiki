@@ -1,6 +1,7 @@
 # This is in construction and not finalized! 
 
 # Changelog 2020.1:
+- upgrade to laravel 6
 - Add training module
 - Redesign landing pages
 - remove small bugs
