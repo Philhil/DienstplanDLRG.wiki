@@ -5,6 +5,7 @@
 - Redesign landing pages
 - remove small bugs
 - userguide accable in menu
+- create demo mode
 
 # Upgrade Guide 2019.1 to 2020.1
 If you come from a version before 2019.1 please upgrade sequentially
@@ -14,7 +15,7 @@ If you come from a version before 2019.1 please upgrade sequentially
 3. Get new Codebase:
 `git checkout tags/2020.1`
 4. Update.env File: you can compare .env.example with your .env or just add the following updates to your .env file:
-> OFFER.DIENSTPLAN=true
+> OFFER.DIENSTPLAN=false
 
 5. Update dependencies: `php composer.phar install && php composer.phar dump-autoload -o`
 6. Update Database Layout: `php artisan migrate`
