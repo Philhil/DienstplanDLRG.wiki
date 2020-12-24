@@ -4,6 +4,6 @@
 ## Upgrade Guide
 If you upgrade from a older version do a step by step upgrade over all major versions. Follow the manuals:
 
-[[Upgrade 2018.1 -> 2019.1|upgrade2018.1to2019.1]]
-
 [[Upgrade 2019.1 -> 2020.1|upgrade2019.1to2020.1]]
+
+[[Upgrade 2018.1 -> 2019.1|upgrade2018.1to2019.1]]
