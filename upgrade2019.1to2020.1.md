@@ -8,6 +8,7 @@
 - userguide accable in menu
 - create demo mode
 - add site statistics
+- Admin Actions on Dashboard like "Dienstplan an alle Versenden"
 
 # Upgrade Guide 2019.1 to 2020.1
 If you come from a version before 2019.1 please upgrade sequentially
