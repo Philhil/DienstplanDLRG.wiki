@@ -7,6 +7,7 @@
 - remove small bugs
 - userguide accable in menu
 - create demo mode
+- add site statistics
 
 # Upgrade Guide 2019.1 to 2020.1
 If you come from a version before 2019.1 please upgrade sequentially
