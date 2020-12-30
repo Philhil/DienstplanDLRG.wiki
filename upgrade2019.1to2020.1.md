@@ -20,6 +20,7 @@ If you come from a version before 2019.1 please upgrade sequentially
 `git checkout tags/2020.1`
 4. Update.env File: you can compare .env.example with your .env or just add the following updates to your .env file:
 > OFFER.DIENSTPLAN=false
+
 > CACHE_DRIVER=array #(Laravel file and database drivers doesn't support tags, wich are used by geoip)
 
 5. Update dependencies: `php composer.phar install && php composer.phar dump-autoload -o`
