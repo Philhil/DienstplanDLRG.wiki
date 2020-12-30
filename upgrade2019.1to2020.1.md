@@ -17,6 +17,7 @@ If you come from a version before 2019.1 please upgrade sequentially
 1. Stop Webserver oder set laravel to maintance `php artisan down` to prevent changes of users
 2. Make a Backup of your Database!
 3. Get new Codebase:
+`git fetch`
 `git checkout tags/2020.1`
 4. Update.env File: you can compare .env.example with your .env or just add the following updates to your .env file:
 > OFFER.DIENSTPLAN=false
