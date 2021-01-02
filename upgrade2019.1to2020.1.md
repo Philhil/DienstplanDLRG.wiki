@@ -28,3 +28,10 @@ If you come from a version before 2019.1 please upgrade sequentially
 6. Update Database Layout: `php artisan migrate`
 7. Restart queue worker `php artisan queue:restart`
 8. Start webserver or reactivate laravel `php artisan up`
+
+## Statistic Fix:
+There is a problem on routes without names (like redirect of /).
+A Soulution exists but not merged yet (https://github.com/rinvex/laravel-statistics/issues/11).
+So we have to fix it:
+1. open   vendor/rinvex/laravel-statistics/src/Jobs/CrunchStatistics.php
+2. got to line around 53 and replace: ` 'name' => $laravelRoute->getName(),` by `'name' => $laravelRoute->getName() ?: $laravelRoute->uri(),` 
