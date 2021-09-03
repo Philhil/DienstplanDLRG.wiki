@@ -12,6 +12,7 @@
   * ics file on approve mail contains wrong time
   * problems when remove a user of a client
   * hide list item marker
+  * user can revert candidate
 
 # Upgrade Guide 2020.1 to 2020.2
 If you come from a version before 2021.2 please upgrade sequentially
