@@ -1,7 +1,7 @@
 # Change log 2020.3:
 * It is possible now to create services that are the same for multiple dates
 * Improve Training: delete self participation (meldung zurückziehen) on mobile view; 
-* User overview: not possible to sort, filter, export and show qualifications
+* User overview: possible to sort, filter, export and show qualifications
 * Not Available / Holidays implemented
 * Hide names when weekly mail is send via mailing list because of privacy reasons
 * When creating a training, no mail is sending now by default 
