@@ -24,5 +24,6 @@ If you come from a version before 2021.2 please upgrade sequentially
 `git checkout tags/2021.3`
 5. Update dependencies: `php composer.phar install && php composer.phar dump-autoload -o`
 6. Update database: `php artisan migrate`
-7. Restart queue worker `php artisan queue:restart`
-8. Start web server or reactivate laravel `php artisan up`
+7. Update env. Variable: add impressum.phone="12345678"
+8. Restart queue worker `php artisan queue:restart`
+9. Start web server or reactivate laravel `php artisan up`
