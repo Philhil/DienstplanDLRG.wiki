@@ -4,7 +4,7 @@
 ## Upgrade Guide
 If you upgrade from a older version do a step by step upgrade over all major versions. Follow the manuals:
 
-[[Upgrade 2021.2 -> 2021.23|upgrade2021.2to2021.3]]
+[[Upgrade 2021.2 -> 2021.3|upgrade2021.2to2021.3]]
 
 [[Upgrade 2021.1 -> 2021.2|upgrade2021.1to2021.2]]
 
