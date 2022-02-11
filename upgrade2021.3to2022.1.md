@@ -3,6 +3,7 @@
 ***
 
 # Change log 2022.1:
+* Upgrade to Laravel 9 (LTS)
 * Add a Calendar
 * bugfix: When edit on training without changing Date, the Date was wrongly changed to now(). This is fixed
 
@@ -14,6 +15,7 @@ If you come from a version before 2021.3 please upgrade sequentially
 3. Get new Codebase:
 `git fetch`
 `git checkout tags/2022.1`
+4. Upgrade to >= PHP 8.0.2
 5. Update dependencies: `php composer.phar install && php composer.phar dump-autoload -o`
 6. Update database: `php artisan migrate`
 7. Update env. Variable: change MAIL_DRIVER=smtp to MAIL_MAILER=smtp
