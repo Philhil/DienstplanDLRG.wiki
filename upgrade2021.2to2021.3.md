@@ -1,4 +1,4 @@
-# Change log 2020.3:
+# Change log 2021.3:
 * It is possible now to create services that are the same for multiple dates
 * Improve Training: delete self participation (meldung zurückziehen) on mobile view; 
 * User overview: possible to sort, filter, export and show qualifications
