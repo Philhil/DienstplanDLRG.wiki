@@ -3,7 +3,8 @@
 ***
 
 # Change log 2022.1:
-* 
+* Add a Calendar
+* bugfix: When edit on training without changing Date, the Date was wrongly changed to now(). This is fixed
 
 # Upgrade Guide 2021.3 to 2022.1
 If you come from a version before 2021.3 please upgrade sequentially
