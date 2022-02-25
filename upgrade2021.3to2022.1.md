@@ -5,7 +5,10 @@
 # Change log 2022.1:
 * Upgrade to Laravel 9 (LTS)
 * Add a Calendar
+* Add Survey module
 * bugfix: When edit on training without changing Date, the Date was wrongly changed to now(). This is fixed
+* bugfix: Mailing of assigned user is now delaied by 5 minutes. If assigning multiple users to a service in a timespan of 5 minutes, all users has a oferview of staffing in there mail
+
 
 # Upgrade Guide 2021.3 to 2022.1
 If you come from a version before 2021.3 please upgrade sequentially
