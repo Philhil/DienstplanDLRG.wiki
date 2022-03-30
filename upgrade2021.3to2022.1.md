@@ -1,7 +1,3 @@
-
-# Draft!
-***
-
 # Change log 2022.1:
 * Upgrade to Laravel 9 (LTS)
 * Add a Calendar
