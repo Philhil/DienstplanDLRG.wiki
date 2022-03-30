@@ -8,6 +8,7 @@
 * Add Survey module
 * bugfix: When edit on training without changing Date, the Date was wrongly changed to now(). This is fixed
 * bugfix: Mailing of assigned user is now delaied by 5 minutes. If assigning multiple users to a service in a timespan of 5 minutes, all users has a oferview of staffing in there mail
+* backup of application itself is removed. The database backup is of course still available.
 
 
 # Upgrade Guide 2021.3 to 2022.1
