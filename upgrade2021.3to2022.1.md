@@ -9,6 +9,7 @@
 * bugfix: When edit on training without changing Date, the Date was wrongly changed to now(). This is fixed
 * bugfix: Mailing of assigned user is now delaied by 5 minutes. If assigning multiple users to a service in a timespan of 5 minutes, all users has a oferview of staffing in there mail
 * bugfix: Holiday issue #106 Service/Training on the last day of holiday where not present in gray when they are not whole day events
+* bugfix: Stats shows wrong: Anzahl User mit min. einen Dienst #99
 * backup of application itself is removed. The database backup is of course still available.
 
 
